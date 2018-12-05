@@ -10,8 +10,8 @@ docker-compose>=1.11
 
 `cd ArgServer/laradock`
 
-`docker-compose up -d nginx mysql`
+`sudo docker-compose up -d nginx mysql`
 
-`docker-compose exec workspace bash`
+`sudo docker-compose exec workspace bash`
 
 具体dock相关操作可参见[laradock.io](https://laradock.io/)
