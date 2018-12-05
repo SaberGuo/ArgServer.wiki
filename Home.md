@@ -1,6 +1,8 @@
 ## 配置需求
 git
+
 docker>=17.12
+
 docker-compose>=1.11
 
 ## 安装
