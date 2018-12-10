@@ -163,44 +163,55 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-## 用户登录认证（郭虓）
+## Sampling point(样点)
+```
+{
+    "point_id": "xxx",//样点编号
+    "data": {
+        "formation_type": "xxx",//群系类型
+        "dominant_species": "xxx",//优势种
+        "community_coverage": "xxx",//群落盖度
+        "community_height": "xxx",//群落高度
+        "topography_vegetation_status": "xxx",//地形和植被概况
+        "administrative_name": "xxx",//行政地名
+        "human_activity": "xxx",//人类活动
+        "note": "xxx",//备注
+    },
+    "lat": "xxx",//纬度
+    "lng": "xxx",//经度
+    "investigator": "xxx",//调查人
+    "investigate_date": "xxx",//调查日期
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+# 用户登录认证（郭虓）
 
-
-
-## 用户注册（郭虓）
+# 用户注册（郭虓）
 利用手机号码进行验证，用户的真实性，具体流程参见[手机注册流程讲解](https://laravel-china.org/courses/laravel-advance-training/5.5/explanation-of-mobile-registration-process/790)
-
 具体代码可参见工程[thcpn](https://github.com/SaberGuo/thcpn),中的
-
-## 找回密码（郭虓）
-
-
-## 修改密码（郭虓）
-
-
+# 找回密码（郭虓）
+# 修改密码（郭虓）
 ## 上传数据(刘庆庆，袁佳策)
-
 /api/data/upload
 {
 }
-
-## 更新数据(刘庆庆，袁佳策)
-
-
-## 上传图片(袁佳策，郭虓)
-
-
-## 下载数据(刘庆庆，袁佳策)
-
-
-## 下载图片(袁佳策，郭虓)
-
-## 下载配置（袁佳策）
-
-
-## web 数据库结构（刘庆庆）
-
-## admin管理界面（郭虓）
-
-
-## 12/12 mileStone
+POST请求上传数据
+样地 /api/data/plot
+样方 /api/data/plot/{plot_id}/quadrat
+物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species
+样点 /api/data/point
+# 更新数据(刘庆庆，袁佳策)
+UPDATE请求更新数据
+样地 /api/data/plot/{plot_id}
+样方 /api/data/plot/{plot_id}/quadrat/{quadrat_id}
+物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species/{species_id}
+样点 /api/data/point/{point_id}
+# 上传图片(袁佳策，郭虓)
+# 下载数据(刘庆庆，袁佳策)
+# 下载图片(袁佳策，郭虓)
+# 下载配置（袁佳策）
+# web 数据库结构（刘庆庆）
+# admin管理界面（郭虓）
+# 12/12 mileStone
