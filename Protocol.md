@@ -3,7 +3,7 @@
 ## Plot(样地)
 ```json
 {
-    "plot_id": "xxx",//样地编号
+    "plot_id": "xxx",[//]样地编号
     "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
     "data": {
         "administrative_region": "xxx",//行政区域
