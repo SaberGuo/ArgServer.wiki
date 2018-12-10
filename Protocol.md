@@ -1,5 +1,171 @@
 ## 数据传输格式(刘庆庆，袁佳策)
 基于json格式进行数据的上传、更新、下载和删除。上传：post, 更新： put, 删除: del， 下载： get
+Plot(样地)
+-------------
+```json
+{
+    "plot_id": "xxx",//样地编号
+    "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
+    "data": {
+        "administrative_region": "xxx",//行政区域
+        "aspect": "xxx",//坡向
+        "slope": "xxx",//坡度
+        "slope_position": "xxx",//坡位
+        "landform": "xxx",//地貌
+        "soil_characteristic": "xxx",//土壤特征
+        "human_activity": "xxx",//人类活动
+
+    },//数据
+    "lat": "xxx",//纬度
+    "lng": "xxx",//经度
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
+Quadrat(样方)
+-------------
+### Herb quadrat(草本样方)
+```json
+{
+    "quadrat_id": "xxx",//样方编号
+    "type": "herb",//草本样方
+    "data": {
+        "arbor_quadrat_id": "xxx",//所属乔木样方编号
+        "shrub_quadrat_id": "xxx",//所属灌木样方编号
+        "community_name": "xxx",//群落名称
+        "quadrat_length": "xxx",//样方长
+        "quadrat_width": "xxx",//样方宽
+        "community_coverage": "xxx",//群落盖度
+        "community_height": "xxx",//群落高度
+
+    },//数据
+    "image": [],//照片url列表
+    "lat": "xxx",//纬度
+    "lng": "xxx",//经度
+    "investigator": "xxx",//调查人
+    "investigate_date": "xxx",//调查日期
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
+### Arbor quadrat(灌木样方)
+```json
+{
+    "quadrat_id": "xxx",//样方编号
+    "type": "arbor",//灌木样方
+    "data": {
+        "arbor_quadrat_id": "xxx",//所属乔木样方编号
+        "community_name": "xxx",//群落名称
+        "quadrat_length": "xxx",//样方长
+        "quadrat_width": "xxx",//样方宽
+        "community_coverage": "xxx",//群落盖度
+        "community_height": "xxx",//群落高度
+        "average_basal_diameter": "xxx",//平均基径
+    },//数据
+    "image": [],//照片url列表
+    "lat": "xxx",//纬度
+    "lng": "xxx",//经度
+    "investigator": "xxx",//调查人
+    "investigate_date": "xxx",//调查日期
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
+### Shrub quadrat(乔木样方)
+```json
+{
+    "quadrat_id": "xxx",//样方编号
+    "type": "shrub",//乔木样方
+    "data": {
+        "community_name": "xxx",//群落名称
+        "quadrat_length": "xxx",//样方长
+        "quadrat_width": "xxx",//样方宽
+        "community_coverage": "xxx",//群落盖度
+        "community_height": "xxx",//群落高度
+        "average_DBH": "xxx",//平均胸径
+    },//数据
+    "image": [],//照片url列表
+    "lat": "xxx",//纬度
+    "lng": "xxx",//经度
+    "investigator": "xxx",//调查人
+    "investigate_date": "xxx",//调查日期
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
+Species(物种)
+-------------
+### Herb species(草本物种)
+```json
+{
+    "species_id": "xxx",//物种编号
+    "type": "herb",//草本物种
+    "name": "xxx",//物种名
+    "latin_name": "xxx",//拉丁名
+    "data": {
+        "plant_number": "xxx",//株丛数
+        "vegetative_bunch_height": "xxx",//营养枝高度
+        "generative_bunch_height": "xxx",//生殖枝高度
+        "coverage": "xxx",//盖度
+        "biomass": "xxx",//生物量
+        "note": "xxx",//备注
+    },//数据
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
+### Arbor species(灌木物种)
+```json
+{
+    "species_id": "xxx",//物种编号
+    "type": "arbor",//灌木物种
+    "name": "xxx",//物种名
+    "latin_name": "xxx",//拉丁名
+    "data": {
+        "tree_number": "xxx",//树号
+        "basal_diameter": "xxx",//基径
+        "height": "xxx",//高度
+        "canopy_x": "xxx",//冠幅X
+        "canopy_y": "xxx",//冠幅Y
+        "note": "xxx",//备注
+    },//数据
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
+### Shrub species(乔木物种)
+```json
+{
+    "species_id": "xxx",//物种编号
+    "type": "shrub",//乔木物种
+    "name": "xxx",//物种名
+    "latin_name": "xxx",//拉丁名
+    "data": {
+        "tree_number": "xxx",//树号
+        "DBH": "xxx",//胸径
+        "height": "xxx",//高度
+        "canopy_x": "xxx",//冠幅X
+        "canopy_y": "xxx",//冠幅Y
+        "note": "xxx",//备注
+    },//数据
+    "create_at": 123,//创建时间毫秒值
+    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
+    "delete_at": 123,//删除时间毫秒值
+}
+```
 ## 用户登录认证（郭虓）
 
 
