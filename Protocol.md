@@ -223,6 +223,25 @@ UPDATE请求更新数据
 
 # 上传图片(袁佳策，郭虓)
 # 下载数据(刘庆庆，袁佳策)
+
+GET请求下载数据
+
+单个样地 /api/data/plot/{plot_id}
+
+所有样地 /api/data/plot
+
+单个样方 /api/data/plot/{plot_id}/quadrat/{quadrat_id}
+
+所有样方 /api/data/plot/{plot_id}/quadrat
+
+单个物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species/{species_id}
+
+所有物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species
+
+单个样点 /api/data/point/{point_id}
+
+所有样点 /api/data/point
+
 # 下载图片(袁佳策，郭虓)
 # 下载配置（袁佳策）
 # web 数据库结构（刘庆庆）
