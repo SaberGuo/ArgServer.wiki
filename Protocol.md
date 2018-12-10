@@ -1,7 +1,6 @@
-## 数据传输格式(刘庆庆，袁佳策)
+# 数据传输格式(刘庆庆，袁佳策)
 基于json格式进行数据的上传、更新、下载和删除。上传：post, 更新： put, 删除: del， 下载： get
-Plot(样地)
--------------
+## Plot(样地)
 ```json
 {
     "plot_id": "xxx",//样地编号
@@ -24,8 +23,7 @@ Plot(样地)
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-Quadrat(样方)
--------------
+## Quadrat(样方)
 ### Herb quadrat(草本样方)
 ```json
 {
@@ -101,8 +99,7 @@ Quadrat(样方)
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-Species(物种)
--------------
+## Species(物种)
 ### Herb species(草本物种)
 ```json
 {
