@@ -1,9 +1,9 @@
 # 数据传输格式(刘庆庆，袁佳策)
 基于json格式进行数据的上传、更新、下载和删除。上传：post, 更新： put, 删除: del， 下载： get
 ## Plot(样地)
-```json
+```
 {
-    "plot_id": "xxx",[//]样地编号
+    "plot_id": "xxx",//样地编号
     "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
     "data": {
         "administrative_region": "xxx",//行政区域
@@ -25,7 +25,7 @@
 ```
 ## Quadrat(样方)
 ### Herb quadrat(草本样方)
-```json
+```
 {
     "quadrat_id": "xxx",//样方编号
     "type": "herb",//草本样方
@@ -51,7 +51,7 @@
 }
 ```
 ### Arbor quadrat(灌木样方)
-```json
+```
 {
     "quadrat_id": "xxx",//样方编号
     "type": "arbor",//灌木样方
@@ -76,7 +76,7 @@
 }
 ```
 ### Shrub quadrat(乔木样方)
-```json
+```
 {
     "quadrat_id": "xxx",//样方编号
     "type": "shrub",//乔木样方
@@ -101,7 +101,7 @@
 ```
 ## Species(物种)
 ### Herb species(草本物种)
-```json
+```
 {
     "species_id": "xxx",//物种编号
     "type": "herb",//草本物种
@@ -122,7 +122,7 @@
 }
 ```
 ### Arbor species(灌木物种)
-```json
+```
 {
     "species_id": "xxx",//物种编号
     "type": "arbor",//灌木物种
@@ -143,7 +143,7 @@
 }
 ```
 ### Shrub species(乔木物种)
-```json
+```
 {
     "species_id": "xxx",//物种编号
     "type": "shrub",//乔木物种
