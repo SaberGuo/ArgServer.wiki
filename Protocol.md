@@ -1,7 +1,8 @@
 ## 数据传输格式(刘庆庆，袁佳策)
 
 基于json格式进行数据的上传、更新、下载和删除。上传：post, 更新： put, 删除: del， 下载： get
-## {
+## 
+   {
 	"user_id":1,
 	"user_name":"name",
 	"sampleland_list":[
