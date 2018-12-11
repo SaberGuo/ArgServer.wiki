@@ -106,6 +106,8 @@
 ## web 数据库结构（刘庆庆）
 ![数据库设计V1.1](images/argserver_db1.1.png)
 
+# delete_at字段设置的必要性？？
+
 ## admin管理界面（郭虓）
 
 
