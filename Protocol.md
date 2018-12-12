@@ -281,11 +281,11 @@
 
 POST请求上传数据
 
-样地 /api/data/plot
+样地 /api/data/land
 
-样方 /api/data/plot/{plot_id}/quadrat
+样方 /api/data/land/{land_id}/plot
 
-物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species
+物种 /api/data/land/{land_id}/plot/{plot_id}/species
 
 样点 /api/data/point
 
@@ -293,11 +293,11 @@ POST请求上传数据
 
 UPDATE请求更新数据
 
-样地 /api/data/plot/{plot_id}
+样地 /api/data/land/{land_id}
 
-样方 /api/data/plot/{plot_id}/quadrat/{quadrat_id}
+样方 /api/data/land/{land_id}/plot/{plot_id}
 
-物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species/{species_id}
+物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}
 
 样点 /api/data/point/{point_id}
 
@@ -324,17 +324,17 @@ UPDATE请求更新数据
 
 GET请求下载数据
 
-单个样地 /api/data/plot/{plot_id}
+单个样地 /api/data/land/{land_id}
 
-所有样地 /api/data/plot
+所有样地 /api/data/land
 
-单个样方 /api/data/plot/{plot_id}/quadrat/{quadrat_id}
+单个样方 /api/data/land/{land_id}/plot/{plot_id}
 
-所有样方 /api/data/plot/{plot_id}/quadrat
+所有样方 /api/data/land/{land_id}/plot
 
-单个物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species/{species_id}
+单个物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}
 
-所有物种 /api/data/plot/{plot_id}/quadrat/{quadrat_id}/species
+所有物种 /api/data/land/{land_id}/plot/{plot_id}/species
 
 单个样点 /api/data/point/{point_id}
 
