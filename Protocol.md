@@ -120,11 +120,11 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* arbor plot(灌木样方)
+* shrub plot(灌木样方)
 ```
 {
     "plot_id": "xxx",//样方编号
-    "type": "arbor",//灌木样方
+    "type": "shrub",//灌木样方
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
         "community_name": "xxx",//群落名称
@@ -145,11 +145,11 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* shrub plot(乔木样方)
+* arbor plot(乔木样方)
 ```
 {
     "plot_id": "xxx",//样方编号
-    "type": "shrub",//乔木样方
+    "type": "arbor",//乔木样方
     "data": {
         "community_name": "xxx",//群落名称
         "plot_length": "xxx",//样方长
@@ -191,11 +191,11 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* arbor species(灌木物种)
+* shrub species(灌木物种)
 ```
 {
     "species_id": "xxx",//物种编号
-    "type": "arbor",//灌木物种
+    "type": "shrub",//灌木物种
     "name": "xxx",//物种名
     "latin_name": "xxx",//拉丁名
     "data": {
@@ -212,11 +212,11 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* shrub species(乔木物种)
+* arbor species(乔木物种)
 ```
 {
     "species_id": "xxx",//物种编号
-    "type": "shrub",//乔木物种
+    "type": "arbor",//乔木物种
     "name": "xxx",//物种名
     "latin_name": "xxx",//拉丁名
     "data": {
