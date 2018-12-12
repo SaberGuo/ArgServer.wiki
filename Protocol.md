@@ -70,10 +70,10 @@
 }
 ```
 
-### Plot(样地)
+### sampleland(样地)
 ```
 {
-    "plot_id": "xxx",//样地编号
+    "land_id": "xxx",//样地编号
     "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
     "data": {
         "administrative_region": "xxx",//行政区域
@@ -93,23 +93,23 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-### Quadrat(样方)
-* Herb quadrat(草本样方)
+### sampleplot(样方)
+* herb plot(草本样方)
 ```
 {
-    "quadrat_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方编号
     "type": "herb",//草本样方
     "data": {
-        "arbor_quadrat_id": "xxx",//所属乔木样方编号
-        "shrub_quadrat_id": "xxx",//所属灌木样方编号
+        "arbor_plot_id": "xxx",//所属乔木样方编号
+        "shrub_plot_id": "xxx",//所属灌木样方编号
         "community_name": "xxx",//群落名称
-        "quadrat_length": "xxx",//样方长
-        "quadrat_width": "xxx",//样方宽
+        "plot_length": "xxx",//样方长
+        "plot_width": "xxx",//样方宽
         "community_coverage": "xxx",//群落盖度
         "community_height": "xxx",//群落高度
 
     },//数据
-    "image": [],//照片url列表
+    "picture_list": [],//照片url列表
     "lat": "xxx",//纬度
     "lng": "xxx",//经度
     "investigator": "xxx",//调查人
@@ -120,21 +120,21 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* Arbor quadrat(灌木样方)
+* arbor plot(灌木样方)
 ```
 {
-    "quadrat_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方编号
     "type": "arbor",//灌木样方
     "data": {
-        "arbor_quadrat_id": "xxx",//所属乔木样方编号
+        "arbor_plot_id": "xxx",//所属乔木样方编号
         "community_name": "xxx",//群落名称
-        "quadrat_length": "xxx",//样方长
-        "quadrat_width": "xxx",//样方宽
+        "plot_length": "xxx",//样方长
+        "plot_width": "xxx",//样方宽
         "community_coverage": "xxx",//群落盖度
         "community_height": "xxx",//群落高度
         "average_basal_diameter": "xxx",//平均基径
     },//数据
-    "image": [],//照片url列表
+    "picture_list": [],//照片url列表
     "lat": "xxx",//纬度
     "lng": "xxx",//经度
     "investigator": "xxx",//调查人
@@ -145,20 +145,20 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* Shrub quadrat(乔木样方)
+* shrub plot(乔木样方)
 ```
 {
-    "quadrat_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方编号
     "type": "shrub",//乔木样方
     "data": {
         "community_name": "xxx",//群落名称
-        "quadrat_length": "xxx",//样方长
-        "quadrat_width": "xxx",//样方宽
+        "plot_length": "xxx",//样方长
+        "plot_width": "xxx",//样方宽
         "community_coverage": "xxx",//群落盖度
         "community_height": "xxx",//群落高度
         "average_DBH": "xxx",//平均胸径
     },//数据
-    "image": [],//照片url列表
+    "picture_list": [],//照片url列表
     "lat": "xxx",//纬度
     "lng": "xxx",//经度
     "investigator": "xxx",//调查人
@@ -169,8 +169,8 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-### Species(物种)
-* Herb species(草本物种)
+### species(物种)
+* herb species(草本物种)
 ```
 {
     "species_id": "xxx",//物种编号
@@ -191,7 +191,7 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* Arbor species(灌木物种)
+* arbor species(灌木物种)
 ```
 {
     "species_id": "xxx",//物种编号
@@ -212,7 +212,7 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-* Shrub species(乔木物种)
+* shrub species(乔木物种)
 ```
 {
     "species_id": "xxx",//物种编号
@@ -233,7 +233,7 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
-### Sampling point(样点)
+### samplepoint(样点)
 ```
 {
     "point_id": "xxx",//样点编号
