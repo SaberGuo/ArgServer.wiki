@@ -178,7 +178,7 @@
     "name": "xxx",//物种名
     "latin_name": "xxx",//拉丁名
     "data": {
-        "plant_number": "xxx",//株丛数
+        "plant_count": "xxx",//株丛数
         "vegetative_bunch_height": "xxx",//营养枝高度
         "generative_bunch_height": "xxx",//生殖枝高度
         "coverage": "xxx",//盖度
