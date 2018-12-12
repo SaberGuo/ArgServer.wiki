@@ -279,27 +279,27 @@
 
 /api/data/upload{}
 
-POST请求上传数据
+~~POST请求上传数据~~
 
-样地 /api/data/land
+~~样地 /api/data/land~~
 
-样方 /api/data/land/{land_id}/plot
+~~样方 /api/data/land/{land_id}/plot~~
 
-物种 /api/data/land/{land_id}/plot/{plot_id}/species
+~~物种 /api/data/land/{land_id}/plot/{plot_id}/species~~
 
-样点 /api/data/point
+~~样点 /api/data/point~~
 
 ## 更新数据(刘庆庆，袁佳策)
 
-UPDATE请求更新数据
+~~UPDATE请求更新数据~~
 
-样地 /api/data/land/{land_id}
+~~样地 /api/data/land/{land_id}~~
 
-样方 /api/data/land/{land_id}/plot/{plot_id}
+~~样方 /api/data/land/{land_id}/plot/{plot_id}~~
 
-物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}
+~~物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}~~
 
-样点 /api/data/point/{point_id}
+~~样点 /api/data/point/{point_id}~~
 
 ## 上传图片(袁佳策，郭虓)
 
@@ -324,21 +324,21 @@ UPDATE请求更新数据
 
 GET请求下载数据
 
-单个样地 /api/data/land/{land_id}
+~~单个样地 /api/data/land/{land_id}~~
 
-所有样地 /api/data/land
+~~所有样地 /api/data/land~~
 
-单个样方 /api/data/land/{land_id}/plot/{plot_id}
+~~单个样方 /api/data/land/{land_id}/plot/{plot_id}~~
 
-所有样方 /api/data/land/{land_id}/plot
+~~所有样方 /api/data/land/{land_id}/plot~~
 
-单个物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}
+~~单个物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}~~
 
-所有物种 /api/data/land/{land_id}/plot/{plot_id}/species
+~~所有物种 /api/data/land/{land_id}/plot/{plot_id}/species~~
 
-单个样点 /api/data/point/{point_id}
+~~单个样点 /api/data/point/{point_id}~~
 
-所有样点 /api/data/point
+~~所有样点 /api/data/point~~
 
 ## 下载图片(袁佳策，郭虓)
 
