@@ -247,6 +247,7 @@
         "human_activity": "xxx",//人类活动
         "note": "xxx",//备注
     },
+    "alt": "xxx",//海拔
     "lat": "xxx",//纬度
     "lng": "xxx",//经度
     "investigator": "xxx",//调查人
