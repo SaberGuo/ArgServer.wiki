@@ -604,7 +604,7 @@ GET请求下载数据
 
 ![数据库设计V1.1](images/argserver_db1.1.png)
 
-delete_at字段设置的必要性？？
+![数据库设计V1.2](images/argserver_db1.2.png)
 
 ## admin管理界面（郭虓）
 
