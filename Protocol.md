@@ -68,6 +68,260 @@
 		}
 	]
 }
+
+```
+### 数据格式定义更新
+```
+{
+	"user_id":1,
+	"user_name":"xxx",
+	"phone":"12345678",
+	"token":"xxx",
+	"sampleland_list":[
+		{
+		"land_id": "xxx",//样地编号
+		"type": "xxx",//样地类型grass草地 bush灌丛 forest森林
+		"code":"1111111", //样地编码
+		"data": {
+        "administrative_region": "xxx",//行政区域
+        "aspect": "xxx",//坡向
+        "slope": "xxx",//坡度
+        "slope_position": "xxx",//坡位
+        "landform": "xxx",//地貌
+        "soil_characteristic": "xxx",//土壤特征
+        "human_activity": "xxx",//人类活动
+
+    	},//数据
+    	"lat": "xxx",//纬度
+    	"lng": "xxx",//经度
+    	"create_at": 123,//创建时间毫秒值
+    	"update_at": 123,//修改时间毫秒值
+    	"upload_at": 123,//上传时间毫秒值
+    	"delete_at": 123,//删除时间毫秒值
+    	"sampleplot_list":[
+    		{
+    			"plot_id":"xxx",//样方id
+    			"type": "herb",//草本样方
+    			"code":"xxxxxxx",//样方编码
+	    		"data": {
+			        "arbor_plot_id": "xxx",//所属乔木样方id
+			        "shrub_plot_id": "xxx",//所属灌木样方id
+			        "community_name": "xxx",//群落名称
+			        "plot_length": "xxx",//样方长
+			        "plot_width": "xxx",//样方宽
+			        "community_coverage": "xxx",//群落盖度
+			        "community_height": "xxx",//群落高度
+
+	    			},//数据
+	    		"picture_list":[],
+	    		"species_list":[
+	    			{
+	    				"species_id": "xxx",//物种id
+	    				"type": "herb",//草本物种
+	    				"code":"xxxx",//物种编码
+	    				"name": "xxx",//物种名
+	    				"latin_name": "xxx",//拉丁名
+	    				"data": {
+					        "plant_count": "xxx",//株丛数
+					        "vegetative_branch_height": "xxx",//营养枝高度
+					        "generative_branch_height": "xxx",//生殖枝高度
+					        "coverage": "xxx",//盖度
+					        "biomass": "xxx",//生物量
+					        "note": "xxx",//备注
+					    },//数据
+					    "create_at": 123,//创建时间毫秒值
+					    "update_at": 123,//修改时间毫秒值
+					    "upload_at": 123,//上传时间毫秒值
+					    "delete_at": 123,//删除时间毫秒值
+	    			}
+	    		],
+	    		"lat": "xxx",//纬度
+			    "lng": "xxx",//经度
+			    "investigator": "xxx",//调查人
+			    "investigate_date": "xxx",//调查日期
+			    "create_at": 123,//创建时间毫秒值
+			    "update_at": 123,//修改时间毫秒值
+			    "upload_at": 123,//上传时间毫秒值
+			    "delete_at": 123,//删除时间毫秒值
+
+    		},
+    		{
+    			"plot_id": "xxx",//样方id
+    			"type": "shrub",//灌木类型
+    			"code":"xxxxxxx",//样方编码
+    			"data": {
+			        "arbor_plot_id": "xxx",//所属乔木样方id
+			        "community_name": "xxx",//群落名称
+			        "plot_length": "xxx",//样方长
+			        "plot_width": "xxx",//样方宽
+			        "community_coverage": "xxx",//群落盖度
+			        "community_height": "xxx",//群落高度
+			        "average_basal_diameter": "xxx",//平均基径
+    				},//数据
+    			"picture_list": [],//照片url列表
+    			"species_list":[
+    				{
+    					"species_id": "xxx",//物种id
+					    "type": "shrub",//灌木物种
+					    "code":"xxxx",//物种编码
+					    "name": "xxx",//物种名
+					    "latin_name": "xxx",//拉丁名
+					    "data": {
+					        "tree_number": "xxx",//树号
+					        "basal_diameter": "xxx",//基径
+					        "height": "xxx",//高度
+					        "canopy_x": "xxx",//冠幅X
+					        "canopy_y": "xxx",//冠幅Y
+					        "note": "xxx",//备注
+					    },//数据
+					    "create_at": 123,//创建时间毫秒值
+					    "update_at": 123,//修改时间毫秒值
+					    "upload_at": 123,//上传时间毫秒值
+					    "delete_at": 123,//删除时间毫秒值
+    				},
+    				{
+	    				"species_id": "xxx",//物种id
+	    				"type": "herb",//草本物种
+	    				"code":"xxxx",//物种编码
+	    				"name": "xxx",//物种名
+	    				"latin_name": "xxx",//拉丁名
+	    				"data": {
+					        "plant_count": "xxx",//株丛数
+					        "vegetative_bunch_height": "xxx",//营养枝高度
+					        "generative_bunch_height": "xxx",//生殖枝高度
+					        "coverage": "xxx",//盖度
+					        "biomass": "xxx",//生物量
+					        "note": "xxx",//备注
+					    },//数据
+					    "create_at": 123,//创建时间毫秒值
+					    "update_at": 123,//修改时间毫秒值
+					    "upload_at": 123,//上传时间毫秒值
+					    "delete_at": 123,//删除时间毫秒值
+	    			}
+    			],
+			    "lat": "xxx",//纬度
+			    "lng": "xxx",//经度
+			    "investigator": "xxx",//调查人
+			    "investigate_date": "xxx",//调查日期
+			    "create_at": 123,//创建时间毫秒值
+			    "update_at": 123,//修改时间毫秒值
+			    "upload_at": 123,//上传时间毫秒值
+			    "delete_at": 123,//删除时间毫秒值
+    		},
+    		{
+    			"plot_id": "xxx",//样方id
+    			"type": "arbor",//乔木样方
+    			"code":"xxxxxxx",//样方编码
+    			"data": {
+			        "community_name": "xxx",//群落名称
+			        "plot_length": "xxx",//样方长
+			        "plot_width": "xxx",//样方宽
+			        "community_coverage": "xxx",//群落盖度
+			        "community_height": "xxx",//群落高度
+			        "average_DBH": "xxx",//平均胸径
+    				},//数据
+			    "picture_list": [],//照片url列表
+			    "species_list":[
+			    	{
+			    		"species_id": "xxx",//物种id
+					    "type": "arbor",//乔木物种
+					    "code":"xxxx",//物种编码
+					    "name": "xxx",//物种名
+					    "latin_name": "xxx",//拉丁名
+					    "data": {
+					        "tree_number": "xxx",//树号
+					        "DBH": "xxx",//胸径
+					        "height": "xxx",//高度
+					        "canopy_x": "xxx",//冠幅X
+					        "canopy_y": "xxx",//冠幅Y
+					        "note": "xxx",//备注
+					    },//数据
+					    "create_at": 123,//创建时间毫秒值
+					    "update_at": 123,//修改时间毫秒值
+					    "upload_at": 123,//上传时间毫秒值
+					    "delete_at": 123,//删除时间毫秒值
+			    	},
+			    	{
+    					"species_id": "xxx",//物种id
+					    "type": "shrub",//灌木物种
+					    "code":"xxxx",//物种编码
+					    "name": "xxx",//物种名
+					    "latin_name": "xxx",//拉丁名
+					    "data": {
+					        "tree_number": "xxx",//树号
+					        "basal_diameter": "xxx",//基径
+					        "height": "xxx",//高度
+					        "canopy_x": "xxx",//冠幅X
+					        "canopy_y": "xxx",//冠幅Y
+					        "note": "xxx",//备注
+					    },//数据
+					    "create_at": 123,//创建时间毫秒值
+					    "update_at": 123,//修改时间毫秒值
+					    "upload_at": 123,//上传时间毫秒值
+					    "delete_at": 123,//删除时间毫秒值
+    				},
+    				{
+	    				"species_id": "xxx",//物种id
+	    				"type": "herb",//草本物种
+	    				"code":"xxxx",//物种编码
+	    				"name": "xxx",//物种名
+	    				"latin_name": "xxx",//拉丁名
+	    				"data": {
+					        "plant_count": "xxx",//株丛数
+					        "vegetative_bunch_height": "xxx",//营养枝高度
+					        "generative_bunch_height": "xxx",//生殖枝高度
+					        "coverage": "xxx",//盖度
+					        "biomass": "xxx",//生物量
+					        "note": "xxx",//备注
+					    },//数据
+					    "create_at": 123,//创建时间毫秒值
+					    "update_at": 123,//修改时间毫秒值
+					    "upload_at": 123,//上传时间毫秒值
+					    "delete_at": 123,//删除时间毫秒值
+	    			}
+			    ],
+			    "lat": "xxx",//纬度
+			    "lng": "xxx",//经度
+			    "investigator": "xxx",//调查人
+			    "investigate_date": "xxx",//调查日期
+			    "create_at": 123,//创建时间毫秒值
+			    "update_at": 123,//修改时间毫秒值
+			    "upload_at": 123,//上传时间毫秒值
+			    "delete_at": 123,//删除时间毫秒值	
+    		}
+    	],
+		"samplepoint_list":[
+			{
+				"point_id": "xxx",//样点id
+				"code":"xxx",//样点编码
+			    "data": {
+			        "formation_type": "xxx",//群系类型
+			        "dominant_species": "xxx",//优势种
+			        "community_coverage": "xxx",//群落盖度
+			        "community_height": "xxx",//群落高度
+			        "topography_vegetation_status": "xxx",//地形和植被概况
+			        "administrative_name": "xxx",//行政地名
+			        "human_activity": "xxx",//人类活动
+			        "note": "xxx",//备注
+			    },
+			    "alt": "xxx",//海拔
+			    "lat": "xxx",//纬度
+			    "lng": "xxx",//经度
+			    "investigator": "xxx",//调查人
+			    "investigate_date": "xxx",//调查日期
+			    "create_at": 123,//创建时间毫秒值
+			    "update_at": 123,//修改时间毫秒值
+			    "upload_at": 123,//上传时间毫秒值
+			    "delete_at": 123,//删除时间毫秒值
+			}
+
+		]
+
+	}
+]
+	
+}
+```
 ```
 
 ### sampleland(样地)
@@ -258,6 +512,7 @@
     "delete_at": 123,//删除时间毫秒值
 }
 ```
+
 
 ## 用户登录认证（郭虓）
 
