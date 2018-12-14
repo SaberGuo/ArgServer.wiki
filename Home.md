@@ -20,8 +20,10 @@ docker-compose>=1.11
  
 `composer install`
 
-`php artisan passport:keys`
+`php artisan migrate //数据库迁移`
 
-`php artisan passport:client --password --name='argserver-android`
+`php artisan passport:keys ／／公钥生成`
+
+`php artisan passport:client --password --name='argserver-android ／／client key  生成`
 
 
