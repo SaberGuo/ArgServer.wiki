@@ -15,3 +15,13 @@ docker-compose>=1.11
 `sudo docker-compose exec workspace bash`
 
 具体dock相关操作可参见[laradock.io](https://laradock.io/)
+
+## server 安装
+ 
+`composer install`
+
+`php artisan passport:keys`
+
+`php artisan passport:client --password --name='argserver-android`
+
+
