@@ -1,4 +1,4 @@
-## 数据传输格式(刘庆庆，袁佳策)
+## 数据传输格式
 
 基于json格式进行数据的上传、更新、下载和删除。上传：post, 更新： put, 删除: del， 下载： get
 ```
@@ -513,47 +513,47 @@
 ```
 
 
-## 用户登录认证（郭虓）
+## 用户登录认证
 
 
 
-## 用户注册（郭虓）
+## 用户注册
 
 利用手机号码进行验证，用户的真实性，具体流程参见[手机注册流程讲解](https://laravel-china.org/courses/laravel-advance-training/5.5/explanation-of-mobile-registration-process/790)
 
 具体代码可参见工程[thcpn](https://github.com/SaberGuo/thcpn),中的
 
-## 找回密码（郭虓）
+## 找回密码
 
 
-## 修改密码（郭虓）
+## 修改密码
 
 
-## 上传数据(刘庆庆，袁佳策)
+## 上传数据
 
-/api/data/upload{}
+/api/data
 
-~~POST请求上传数据~~
+POST请求上传数据-post
 
-~~样地 /api/data/land~~
+样地 /api/data/lands
 
-~~样方 /api/data/land/{land_id}/plot~~
+样方 /api/data/lands/{land_id}/plots
 
-~~物种 /api/data/land/{land_id}/plot/{plot_id}/species~~
+物种 /api/data/lands/{land_id}/plots/{plot_id}/species
 
-~~样点 /api/data/point~~
+样点 /api/data/points
 
-## 更新数据(刘庆庆，袁佳策)
+## 更新与删除数据
 
-~~UPDATE请求更新数据~~
+UPDATE请求更新数据-put
+DELETE删除数据-delete
+样地 /api/data/lands/{land_id}
 
-~~样地 /api/data/land/{land_id}~~
+样方 /api/data//plots/{plot_id}
 
-~~样方 /api/data/land/{land_id}/plot/{plot_id}~~
+物种 /api/data/species/{species_id}
 
-~~物种 /api/data/land/{land_id}/plot/{plot_id}/species/{species_id}~~
-
-~~样点 /api/data/point/{point_id}~~
+样点 /api/data/points/{point_id}
 
 ## 上传图片(袁佳策，郭虓)
 
