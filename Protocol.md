@@ -491,7 +491,7 @@
 ### picuture(图片)
  ```
  {
-     "type": "xxx",//所属对象类型，land\point\specie\plot
+     "type": "xxx",//所属对象类型，land\point\species\plot
      "owner_id": "xxx",//所属对象自增ID
      "url": "xxx",//URL路径
  }
