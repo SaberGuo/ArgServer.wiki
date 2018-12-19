@@ -326,7 +326,7 @@
 ### sampleland(样地)
 ```
 {
-	  "land_id": "xxx",//样地编号
+    "land_id": "xxx",//样地编号
     "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
     "data": {	 
         "administrative_region": "xxx",//行政区域
@@ -339,7 +339,7 @@
     },//数据
     "lat": xxx,//纬度
     "lng": xxx,//经度
-		"alt": xxx,//高度
+    "alt": xxx,//高度
     "upload_at": 123,//上传时间毫秒值
 
 }
@@ -348,7 +348,7 @@
 * herb plot(草本样方)
 ```
 {
-	  "plot_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方编号
     "type": "herb",//草本样方
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
@@ -362,7 +362,7 @@
     },//数据
     "lat": xxx,//纬度
     "lng": xxx,//经度
-		"alt": xxx,//海拔高度
+    "alt": xxx,//海拔高度
     "investigator_name": "xxx",//调查人
     "investigated_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
@@ -384,9 +384,9 @@
     },//数据
     "lat": xxx,//纬度
     "lng": xxx,//经度
-		"alt": xxx,
+    "alt": xxx,
     "investigator_name": "xxx",//调查人
-    "investigate_at": "xxx",//调查日期
+    "investigated_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
 }
 ```
@@ -403,11 +403,11 @@
         "community_height": "xxx",//群落高度
         "average_DBH": "xxx",//平均胸径
     },//数据
-		"lat": xxx,//纬度
+    "lat": xxx,//纬度
     "lng": xxx,//经度
-		"alt": xxx,
+    "alt": xxx,
     "investigator_name": "xxx",//调查人
-    "investigate_at": "xxx",//调查日期
+    "investigated_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
 }
 ```
@@ -484,7 +484,7 @@
     "lat": "xxx",//纬度
     "lng": "xxx",//经度
     "investigator_name": "xxx",//调查人
-    "investigate_at": "xxx",//调查日期
+    "investigated_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
 }
 ```
@@ -492,7 +492,7 @@
  ```
  {
      "type": "xxx",//所属对象类型，land\point\specie\plot
-		 "owner_id": "xxx",//所属对象自增ID
+     "owner_id": "xxx",//所属对象自增ID
      "url": "xxx",//URL路径
  }
  ```
