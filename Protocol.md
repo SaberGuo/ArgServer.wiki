@@ -55,7 +55,7 @@
 			"land_name":"name2",
 			"sampleplot_list":[]
 		}
-		
+
 	],
 	"samplepoint_list":[
 		{
@@ -287,7 +287,7 @@
 			    "create_at": 123,//创建时间毫秒值
 			    "update_at": 123,//修改时间毫秒值
 			    "upload_at": 123,//上传时间毫秒值
-			    "delete_at": 123,//删除时间毫秒值	
+			    "delete_at": 123,//删除时间毫秒值
     		}
     	],
 		"samplepoint_list":[
@@ -319,16 +319,16 @@
 
 	}
 ]
-	
+
 }
 ```
 
 ### sampleland(样地)
 ```
 {
-    "land_id": "xxx",//样地编号
+	  "land_id": "xxx",//样地编号
     "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
-    "data": {
+    "data": {	 
         "administrative_region": "xxx",//行政区域
         "aspect": "xxx",//坡向
         "slope": "xxx",//坡度
@@ -336,21 +336,19 @@
         "landform": "xxx",//地貌
         "soil_characteristic": "xxx",//土壤特征
         "human_activity": "xxx",//人类活动
-
     },//数据
-    "lat": "xxx",//纬度
-    "lng": "xxx",//经度
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
+    "lat": xxx,//纬度
+    "lng": xxx,//经度
+		"alt": xxx,//高度
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
+
 }
 ```
 ### sampleplot(样方)
 * herb plot(草本样方)
 ```
 {
-    "plot_id": "xxx",//样方编号
+	  "plot_id": "xxx",//样方编号
     "type": "herb",//草本样方
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
@@ -362,15 +360,12 @@
         "community_height": "xxx",//群落高度
 
     },//数据
-    "picture_list": [],//照片url列表
-    "lat": "xxx",//纬度
-    "lng": "xxx",//经度
-    "investigator": "xxx",//调查人
-    "investigate_date": "xxx",//调查日期
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
+    "lat": xxx,//纬度
+    "lng": xxx,//经度
+		"alt": xxx,//海拔高度
+    "investigator_name": "xxx",//调查人
+    "investigated_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
 * shrub plot(灌木样方)
@@ -387,15 +382,12 @@
         "community_height": "xxx",//群落高度
         "average_basal_diameter": "xxx",//平均基径
     },//数据
-    "picture_list": [],//照片url列表
-    "lat": "xxx",//纬度
-    "lng": "xxx",//经度
-    "investigator": "xxx",//调查人
-    "investigate_date": "xxx",//调查日期
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
+    "lat": xxx,//纬度
+    "lng": xxx,//经度
+		"alt": xxx,
+    "investigator_name": "xxx",//调查人
+    "investigate_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
 * arbor plot(乔木样方)
@@ -411,15 +403,12 @@
         "community_height": "xxx",//群落高度
         "average_DBH": "xxx",//平均胸径
     },//数据
-    "picture_list": [],//照片url列表
-    "lat": "xxx",//纬度
-    "lng": "xxx",//经度
-    "investigator": "xxx",//调查人
-    "investigate_date": "xxx",//调查日期
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
+		"lat": xxx,//纬度
+    "lng": xxx,//经度
+		"alt": xxx,
+    "investigator_name": "xxx",//调查人
+    "investigate_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
 ### species(物种)
@@ -438,10 +427,7 @@
         "biomass": "xxx",//生物量
         "note": "xxx",//备注
     },//数据
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
 * shrub species(灌木物种)
@@ -459,10 +445,7 @@
         "canopy_y": "xxx",//冠幅Y
         "note": "xxx",//备注
     },//数据
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
 * arbor species(乔木物种)
@@ -480,10 +463,7 @@
         "canopy_y": "xxx",//冠幅Y
         "note": "xxx",//备注
     },//数据
-    "create_at": 123,//创建时间毫秒值
     "update_at": 123,//修改时间毫秒值
-    "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
 ### samplepoint(样点)
@@ -503,15 +483,19 @@
     "alt": "xxx",//海拔
     "lat": "xxx",//纬度
     "lng": "xxx",//经度
-    "investigator": "xxx",//调查人
-    "investigate_date": "xxx",//调查日期
-    "create_at": 123,//创建时间毫秒值
-    "update_at": 123,//修改时间毫秒值
+    "investigator_name": "xxx",//调查人
+    "investigate_at": "xxx",//调查日期
     "upload_at": 123,//上传时间毫秒值
-    "delete_at": 123,//删除时间毫秒值
 }
 ```
-
+### picuture(图片)
+ ```
+ {
+     "type": "xxx",//所属对象类型，land\point\specie\plot
+		 "owner_id": "xxx",//所属对象自增ID
+     "url": "xxx",//URL路径
+ }
+ ```
 
 ## 用户登录认证
 
@@ -560,9 +544,9 @@
 
 ## 上传图片(袁佳策，郭虓)
 
-利用阿里云的OSS对象存储服务 针对App用户采用临时账号权限(STS) 
+利用阿里云的OSS对象存储服务 针对App用户采用临时账号权限(STS)
 
-[参考说明1-访问控制](https://help.aliyun.com/document_detail/31867.html?spm=a2c4g.11186623.2.11.30b040cf12zSO1#h2-url-8)、[参考说明2-STS临时授权访问](https://help.aliyun.com/document_detail/31935.html?spm=a2c4g.11186623.2.14.5ca63b05KldCtV) 
+[参考说明1-访问控制](https://help.aliyun.com/document_detail/31867.html?spm=a2c4g.11186623.2.11.30b040cf12zSO1#h2-url-8)、[参考说明2-STS临时授权访问](https://help.aliyun.com/document_detail/31935.html?spm=a2c4g.11186623.2.14.5ca63b05KldCtV)
 
 * OSS：提供上传、下载、上传回调等功能。
 * 开发者的移动客户端（app或者网页应用），简称客户端：通过开发者提供的服务，间接使用OSS。
