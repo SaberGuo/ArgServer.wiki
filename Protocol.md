@@ -463,7 +463,7 @@
         "canopy_y": "xxx",//冠幅Y
         "note": "xxx",//备注
     },//数据
-    "update_at": 123,//修改时间毫秒值
+    "upload_at": 123,//上传时间毫秒值
 }
 ```
 ### samplepoint(样点)
@@ -492,7 +492,7 @@
  ```
  {
      "type": "xxx",//所属对象类型，land\point\species\plot
-     "owner_id": "xxx",//所属对象自增ID
+     "owner_id": "xxx",//type类型对应数据表里xxx_id 例如type是land则对应的是land数据表的land_id字段
      "url": "xxx",//URL路径
  }
  ```
