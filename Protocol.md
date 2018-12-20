@@ -326,7 +326,8 @@
 ### sampleland(样地)
 ```
 {
-    "land_id": "xxx",//样地编号
+    "land_id": "xxx",//样地ID(app端生成)
+    "code": "xxx",//样地编号(用户自定义)
     "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
     "data": {	 
         "administrative_region": "xxx",//行政区域
@@ -348,7 +349,8 @@
 * herb plot(草本样方)
 ```
 {
-    "plot_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "type": "herb",//草本样方
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
@@ -371,7 +373,8 @@
 * shrub plot(灌木样方)
 ```
 {
-    "plot_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "type": "shrub",//灌木样方
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
@@ -393,7 +396,8 @@
 * arbor plot(乔木样方)
 ```
 {
-    "plot_id": "xxx",//样方编号
+    "plot_id": "xxx",//样方ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "type": "arbor",//乔木样方
     "data": {
         "community_name": "xxx",//群落名称
@@ -415,7 +419,8 @@
 * herb species(草本物种)
 ```
 {
-    "species_id": "xxx",//物种编号
+    "species_id": "xxx",//物种ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "type": "herb",//草本物种
     "name": "xxx",//物种名
     "latin_name": "xxx",//拉丁名
@@ -433,7 +438,8 @@
 * shrub species(灌木物种)
 ```
 {
-    "species_id": "xxx",//物种编号
+    "species_id": "xxx",//物种ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "type": "shrub",//灌木物种
     "name": "xxx",//物种名
     "latin_name": "xxx",//拉丁名
@@ -451,7 +457,8 @@
 * arbor species(乔木物种)
 ```
 {
-    "species_id": "xxx",//物种编号
+    "species_id": "xxx",//物种ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "type": "arbor",//乔木物种
     "name": "xxx",//物种名
     "latin_name": "xxx",//拉丁名
@@ -469,7 +476,8 @@
 ### samplepoint(样点)
 ```
 {
-    "point_id": "xxx",//样点编号
+    "point_id": "xxx",//样点ID(app端生成)
+    "code": "xxx",//样方编号(用户自定义)
     "data": {
         "formation_type": "xxx",//群系类型
         "dominant_species": "xxx",//优势种
@@ -491,6 +499,7 @@
 ### picuture(图片)
  ```
  {
+     "picture_id": "xxx",//照片ID(app端生成)
      "type": "xxx",//所属对象类型，land\point\species\plot
      "owner_id": "xxx",//type类型对应数据表里xxx_id 例如type是land则对应的是land数据表的land_id字段
      "url": "xxx",//URL路径
