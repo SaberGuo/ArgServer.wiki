@@ -352,6 +352,9 @@
     "plot_id": "xxx",//样方ID(app端生成)
     "code": "xxx",//样方编号(用户自定义)
     "type": "herb",//草本样方
+    "owner_list":{
+        "plot": ["plot_id", "plot_id", "plot_id"]
+    },
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
         "shrub_plot_id": "xxx",//所属灌木样方编号
@@ -376,6 +379,9 @@
     "plot_id": "xxx",//样方ID(app端生成)
     "code": "xxx",//样方编号(用户自定义)
     "type": "shrub",//灌木样方
+    "owner_list":{
+        "plot": ["plot_id", "plot_id", "plot_id"]
+    },
     "data": {
         "arbor_plot_id": "xxx",//所属乔木样方编号
         "community_name": "xxx",//群落名称
@@ -399,6 +405,9 @@
     "plot_id": "xxx",//样方ID(app端生成)
     "code": "xxx",//样方编号(用户自定义)
     "type": "arbor",//乔木样方
+    "owner_list":{
+        "plot": ["plot_id", "plot_id", "plot_id"]
+    },
     "data": {
         "community_name": "xxx",//群落名称
         "plot_length": "xxx",//样方长
