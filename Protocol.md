@@ -356,8 +356,6 @@
         "plot": ["plot_id", "plot_id", "plot_id"]
     },
     "data": {
-        "arbor_plot_id": "xxx",//所属乔木样方编号
-        "shrub_plot_id": "xxx",//所属灌木样方编号
         "community_name": "xxx",//群落名称
         "plot_length": "xxx",//样方长
         "plot_width": "xxx",//样方宽
@@ -383,7 +381,6 @@
         "plot": ["plot_id", "plot_id", "plot_id"]
     },
     "data": {
-        "arbor_plot_id": "xxx",//所属乔木样方编号
         "community_name": "xxx",//群落名称
         "plot_length": "xxx",//样方长
         "plot_width": "xxx",//样方宽
