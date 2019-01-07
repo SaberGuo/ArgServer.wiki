@@ -5,11 +5,11 @@
 {
 	"user_id":1,
 	"user_name":"name",
-	"sampleland_list":[
+	"land_list":[
 		{
 			"land_id":1,
 			"land_name":"name1",
-			"sampleplot_list":[
+			"plot_list":[
 				{
 					"plot_id":1,
 					"plot_name":"xx1",
@@ -53,11 +53,11 @@
 		{
 			"land_id":2,
 			"land_name":"name2",
-			"sampleplot_list":[]
+			"plot_list":[]
 		}
 
 	],
-	"samplepoint_list":[
+	"point_list":[
 		{
 			"point_id":1,
 			"point_code":"1111x"
@@ -77,7 +77,7 @@
 	"user_name":"xxx",
 	"phone":"12345678",
 	"token":"xxx",
-	"sampleland_list":[
+	"land_list":[
 		{
 		"land_id": "xxx",//样地编号
 		"type": "xxx",//样地类型grass草地 bush灌丛 forest森林
@@ -98,7 +98,7 @@
     	"update_at": 123,//修改时间毫秒值
     	"upload_at": 123,//上传时间毫秒值
     	"delete_at": 123,//删除时间毫秒值
-    	"sampleplot_list":[
+    	"plot_list":[
     		{
     			"plot_id":"xxx",//样方id
     			"type": "herb",//草本样方
@@ -290,7 +290,7 @@
 			    "delete_at": 123,//删除时间毫秒值
     		}
     	],
-		"samplepoint_list":[
+		"point_list":[
 			{
 				"point_id": "xxx",//样点id
 				"code":"xxx",//样点编码
