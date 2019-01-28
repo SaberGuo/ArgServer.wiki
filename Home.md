@@ -16,6 +16,16 @@ docker-compose>=1.11
 
 具体dock相关操作可参见[laradock.io](https://laradock.io/)
 
+## install GMP on workspace
+
+To install GMP on PHP7 on Ubuntu:
+
+Run: sudo apt-get install php7.0-gmp
+
+And add the following to php.ini:
+
+extension=php_gmp.so
+
 ## server 安装
  
 `composer install`
