@@ -80,7 +80,7 @@
 	"land_list":[
 		{
 		"land_id": "xxx",//样地编号
-		"type": "xxx",//样地类型grass草地 bush灌丛 forest森林
+		"type": "xxx",//样地类型grass草地 bush灌丛 tree森林
 		"code":"1111111", //样地编码
 		"data": {
         "administrative_region": "xxx",//行政区域
@@ -328,7 +328,7 @@
 {
     "land_id": "xxx",//样地ID(app端生成)
     "code": "xxx",//样地编号(用户自定义)
-    "type": "xxx",//样地类型grass草地 bush灌丛 forest森林
+    "type": "xxx",//样地类型grass草地 bush灌丛 tree森林
     "data": {	 
         "administrative_region": "xxx",//行政区域
         "aspect": "xxx",//坡向
