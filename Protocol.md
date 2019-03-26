@@ -3,70 +3,108 @@
 基于json格式进行数据的上传、更新、下载和删除。上传：post, 更新： put, 删除: del， 下载： get
 ```
 {
-	"user_id":1,
-	"user_name":"name",
-	"land_list":[
-		{
-			"land_id":1,
-			"land_name":"name1",
-			"plot_list":[
-				{
-					"plot_id":1,
-					"plot_name":"xx1",
-					"species_list":[
-						{
-							"species_id":1,
-							"species_name":"a",
-							"species_type":"1"
-						},
-						{
-							"species_type":"2",
-							"species_name":"b",
-							"species_type":"1"
-						}
-					],
-					"picture_list":[
-						{
-							"pic_id":1,
-							"pic_name":"a"
-						}
-						{
-							"pic_id":2,
-							"pic_name":"b"
-						}
-					]
-				},
-				{
-					"plot_id":2,
-					"plot_name":"xx1",
-					"species_list":[],
-					"picture_list":[]
-				},
-				{
-					"plot_id":3,
-					"plot_name":"xx1",
-					"species_list":[],
-					"picture_list":[]
-				}
-			]
-		},
-		{
-			"land_id":2,
-			"land_name":"name2",
-			"plot_list":[]
-		}
+    "data": [
+        {
+            "id": 42,
+            "lat": "39.988234",
+            "lng": "116.358087",
+            "alt": null,
+            "type": "grass",
+            "investigator_name": null,
+            "investigated_at": null,
+            "plot_list": [
+                {
+                    "id": 30,
+                    "plot_id": "3-20190325140836420",
+                    "code": "456",
+                    "land_id": 42,
+                    "type": "herb",
+                    "data": "{\"plot_width\": null, \"plot_length\": null, \"community_name\": null, \"community_height\": null, \"community_coverage\": null}",
+                    "lat": null,
+                    "lng": null,
+                    "alt": null,
+                    "investigator_name": null,
+                    "investigated_at": null,
+                    "upload_at": null,
+                    "updated_at": "2019-03-25 08:47:20",
+                    "created_at": "2019-03-25 08:47:20",
+                    "species_list": [],
+                    "pictures_list": [
+                        {
+                            "id": 2,
+                            "picture_id": "3-20190319171043659",
+                            "type": "plot",
+                            "owner_id": 30,
+                            "url": "teete",
+                            "updated_at": "2019-03-26 16:35:45",
+                            "created_at": "2019-03-25 09:17:51"
+                        },
+                        {
+                            "id": 3,
+                            "picture_id": "3-20190325140846962",
+                            "type": "plot",
+                            "owner_id": 30,
+                            "url": "3-201903251408469621841963457.jpg",
+                            "updated_at": "2019-03-26 16:35:50",
+                            "created_at": "2019-03-25 09:26:58"
+                        }
+                    ]
+                },
+                {
+                    "id": 31,
+                    "plot_id": "3-20190325204812094",
+                    "code": "789",
+                    "land_id": 42,
+                    "type": "herb",
+                    "data": "{\"plot_width\": null, \"plot_length\": null, \"community_name\": null, \"community_height\": null, \"community_coverage\": null}",
+                    "lat": null,
+                    "lng": null,
+                    "alt": null,
+                    "investigator_name": null,
+                    "investigated_at": null,
+                    "upload_at": null,
+                    "updated_at": "2019-03-26 00:47:03",
+                    "created_at": "2019-03-26 00:47:03",
+                    "species_list": [],
+                    "pictures_list": []
+                }
+            ],
+            "pictures_list": [],
+            "data": {
+                "slope": null,
+                "aspect": null,
+                "landform": null,
+                "human_activity": null,
+                "slope_position": "上坡位",
+                "soil_characteristic": null,
+                "administrative_region": "中国北京市海淀区校园中路"
+            }
+        }
+    ]
+}
 
-	],
-	"point_list":[
-		{
-			"point_id":1,
-			"point_code":"1111x"
-		},
-		{
-			"point_id":2,
-			"point_code":"2222x"
-		}
-	]
+{
+    "data": [
+        {
+            "point_id": "3-20190305134959291",
+            "lat": null,
+            "lng": null,
+            "alt": null,
+            "investigator_name": null,
+            "investigated_at": null,
+            "pictures_list": [],
+            "data": {
+                "note": null,
+                "formation_type": null,
+                "human_activity": null,
+                "community_height": null,
+                "dominant_species": null,
+                "community_coverage": null,
+                "administrative_name": null,
+                "topography_vegetation_status": null
+            }
+        }
+    ]
 }
 ```
 ### 数据格式定义更新
