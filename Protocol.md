@@ -4,68 +4,200 @@
 ```
 [
     {
-        "id": 42,
-        "lat": "39.988234",
-        "lng": "116.358087",
+        "id": 44,
+        "land_id": "3-20190326223616396",
+        "code": "forrest",
+        "upload_at": "2019-03-26 22:42:20",
+        "lat": "39.988643",
+        "lng": "116.358030",
         "alt": null,
-        "type": "grass",
+        "type": "tree",
         "investigator_name": null,
         "investigated_at": null,
         "plot_list": [
             {
-                "id": 30,
-                "plot_id": "3-20190325140836420",
-                "code": "456",
-                "land_id": 42,
-                "type": "herb",
-                "data": "{\"plot_width\": null, \"plot_length\": null, \"community_name\": null, \"community_height\": null, \"community_coverage\": null}",
-                "lat": null,
-                "lng": null,
+                "id": 32,
+                "plot_id": "3-20190326223642765",
+                "code": "qiaomu",
+                "land_id": "3-20190326223616396",
+                "type": "arbor",
+                "data": {
+                    "plot_width": "1",
+                    "average_DBH": null,
+                    "plot_length": "1",
+                    "community_name": null,
+                    "community_height": null,
+                    "community_coverage": null
+                },
+                "lat": "39.988643",
+                "lng": "116.358030",
                 "alt": null,
-                "investigator_name": null,
-                "investigated_at": null,
-                "upload_at": null,
-                "updated_at": "2019-03-25 08:47:20",
-                "created_at": "2019-03-25 08:47:20",
-                "species_list": [],
+                "investigator_name": "yjc",
+                "investigated_at": "2019-03-26 00:00:00",
+                "upload_at": "2019-03-26 22:42:20",
+                "updated_at": "2019-03-26 14:42:18",
+                "created_at": "2019-03-26 14:42:18",
+                "species_list": [
+                    {
+                        "id": 26,
+                        "species_id": "3-20190326223722296",
+                        "code": "qiaomu",
+                        "plot_id": "3-20190326223642765",
+                        "type": "arbor",
+                        "data": {
+                            "DBH": "10",
+                            "note": "test",
+                            "height": "100",
+                            "canopy_x": null,
+                            "canopy_y": null,
+                            "tree_number": "1"
+                        },
+                        "name": "qiaomu",
+                        "latin_name": null,
+                        "upload_at": "2019-03-26 22:42:20",
+                        "updated_at": "2019-03-26 14:42:18",
+                        "created_at": "2019-03-26 14:42:18",
+                        "pictures_list": []
+                    }
+                ],
                 "pictures_list": [
                     {
-                        "id": 2,
-                        "picture_id": "3-20190319171043659",
+                        "id": 4,
+                        "picture_id": "3-20190326223715047",
                         "type": "plot",
-                        "owner_id": 30,
-                        "url": "teete",
-                        "updated_at": "2019-03-26 16:35:45",
-                        "created_at": "2019-03-25 09:17:51"
-                    },
-                    {
-                        "id": 3,
-                        "picture_id": "3-20190325140846962",
-                        "type": "plot",
-                        "owner_id": 30,
-                        "url": "3-201903251408469621841963457.jpg",
-                        "updated_at": "2019-03-26 16:35:50",
-                        "created_at": "2019-03-25 09:26:58"
+                        "owner_id": 32,
+                        "url": "3-201903262237150471770989207.jpg",
+                        "updated_at": "2019-03-26 14:42:20",
+                        "created_at": "2019-03-26 14:42:20"
                     }
-                ]
+                ],
+                "owner_list": {
+                    "plot": []
+                }
             },
             {
-                "id": 31,
-                "plot_id": "3-20190325204812094",
-                "code": "789",
-                "land_id": 42,
-                "type": "herb",
-                "data": "{\"plot_width\": null, \"plot_length\": null, \"community_name\": null, \"community_height\": null, \"community_coverage\": null}",
-                "lat": null,
-                "lng": null,
+                "id": 33,
+                "plot_id": "3-20190326223756270",
+                "code": "bush",
+                "land_id": "3-20190326223616396",
+                "type": "shrub",
+                "data": {
+                    "plot_width": "1",
+                    "plot_length": "1",
+                    "community_name": "guancong",
+                    "community_height": null,
+                    "community_coverage": "0.5",
+                    "average_basal_diameter": null
+                },
+                "lat": "39.988643",
+                "lng": "116.358030",
                 "alt": null,
-                "investigator_name": null,
-                "investigated_at": null,
-                "upload_at": null,
-                "updated_at": "2019-03-26 00:47:03",
-                "created_at": "2019-03-26 00:47:03",
-                "species_list": [],
-                "pictures_list": []
+                "investigator_name": "yjc",
+                "investigated_at": "2019-03-26 00:00:00",
+                "upload_at": "2019-03-26 22:42:20",
+                "updated_at": "2019-03-26 14:42:18",
+                "created_at": "2019-03-26 14:42:18",
+                "species_list": [
+                    {
+                        "id": 27,
+                        "species_id": "3-20190326223840231",
+                        "code": "3",
+                        "plot_id": "3-20190326223756270",
+                        "type": "shrub",
+                        "data": {
+                            "note": "test",
+                            "height": null,
+                            "canopy_x": null,
+                            "canopy_y": null,
+                            "tree_number": "2",
+                            "basal_diameter": null
+                        },
+                        "name": "bush",
+                        "latin_name": null,
+                        "upload_at": "2019-03-26 22:42:20",
+                        "updated_at": "2019-03-26 14:42:18",
+                        "created_at": "2019-03-26 14:42:18",
+                        "pictures_list": []
+                    }
+                ],
+                "pictures_list": [
+                    {
+                        "id": 5,
+                        "picture_id": "3-20190326223834013",
+                        "type": "plot",
+                        "owner_id": 33,
+                        "url": "3-20190326223834013373689573.jpg",
+                        "updated_at": "2019-03-26 14:42:21",
+                        "created_at": "2019-03-26 14:42:21"
+                    }
+                ],
+                "owner_list": {
+                    "plot": [
+                        "3-20190326223642765"
+                    ]
+                }
+            },
+            {
+                "id": 34,
+                "plot_id": "3-20190326223905174",
+                "code": "grass",
+                "land_id": "3-20190326223616396",
+                "type": "herb",
+                "data": {
+                    "plot_width": "1",
+                    "plot_length": "1",
+                    "community_name": null,
+                    "community_height": null,
+                    "community_coverage": null
+                },
+                "lat": "39.988162",
+                "lng": "116.358139",
+                "alt": null,
+                "investigator_name": "yjc",
+                "investigated_at": "2019-03-26 00:00:00",
+                "upload_at": "2019-03-26 22:42:20",
+                "updated_at": "2019-03-26 14:42:18",
+                "created_at": "2019-03-26 14:42:18",
+                "species_list": [
+                    {
+                        "id": 28,
+                        "species_id": "3-20190326223941182",
+                        "code": "1",
+                        "plot_id": "3-20190326223905174",
+                        "type": "herb",
+                        "data": {
+                            "note": "test",
+                            "biomass": null,
+                            "coverage": null,
+                            "plant_count": "23",
+                            "generative_bunch_height": null,
+                            "vegetative_bunch_height": "10"
+                        },
+                        "name": "caoben",
+                        "latin_name": null,
+                        "upload_at": "2019-03-26 22:42:20",
+                        "updated_at": "2019-03-26 14:42:18",
+                        "created_at": "2019-03-26 14:42:18",
+                        "pictures_list": []
+                    }
+                ],
+                "pictures_list": [
+                    {
+                        "id": 6,
+                        "picture_id": "3-20190326223934608",
+                        "type": "plot",
+                        "owner_id": 34,
+                        "url": "3-20190326223934608458124862.jpg",
+                        "updated_at": "2019-03-26 14:42:22",
+                        "created_at": "2019-03-26 14:42:22"
+                    }
+                ],
+                "owner_list": {
+                    "plot": [
+                        "3-20190326223642765",
+                        "3-20190326223756270"
+                    ]
+                }
             }
         ],
         "pictures_list": [],
